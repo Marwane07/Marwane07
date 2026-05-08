@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Inter&weight=600&size=30&pause=1000&color=00FF99&center=true&vCenter=true&width=600&lines=Hi+there!+I'm+Marwane+Lahfidi;Backend+Software+Engineer;Building+Scalable+Systems;Exploring+AI+%26+Automation" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Inter&weight=600&size=30&pause=1000&color=00FF99&center=true&vCenter=true&width=600&lines=Hi+there!+I'm+Marwane+Lahfidi;Software+Engineer;Building+Scalable+Architectures;Event-Driven+%26+Microservices" alt="Typing SVG" />
 </div>
 
 <p align="center">
@@ -10,44 +10,49 @@
 
 ### ✦ About Me
 
-I am a **Backend Software Engineer** with a passion for designing and building robust, scalable, and high-performance systems. My expertise lies in backend architecture, API development, and seamlessly integrating microservices. Beyond traditional backend development, I am deeply interested in **AI, automation, and creative startups**.
+I am a **Software Engineer** specializing in **Java & Spring Boot** with over 3 years of experience in designing high-performance, scalable applications and robust microservices architectures. I thrive on solving complex backend challenges, focusing on performance optimization, and building modern, event-driven systems.
 
-- 🔭 **Currently Working On:** Expanding my expertise in **AI-driven applications** and **Voice AI** integrations.
-- 💡 **Interests:** Scalable Architectures, Microservices, Creative AI Projects, and Startups.
-- 💬 **Ask me about:** Java, Spring Boot, PostgreSQL, Docker, and API Design.
-- 📫 **How to reach me:** [Connect via LinkedIn](https://linkedin.com/in/marwanelahfidi) or email me.
+- 🔭 **Focus Areas:** Clean Architecture, Domain-Driven Design (DDD), CQRS, and Event Sourcing.
+- 💡 **Interests:** Event-Driven Architecture, Scalable Distributed Systems, Cloud-Native Deployments, and AI integrations.
+- 💬 **Ask me about:** Java, Spring Boot, NestJS, Apache Kafka, Elasticsearch, and API Gateways.
+- 📫 **How to reach me:** [Connect via LinkedIn](https://linkedin.com/in/marwane-lahfidi/) or [Email](mailto:marwanelahfidi@gmail.com).
 
 ---
 
-### 🛠️ Tech Stack & Tools
+### 🛠️ Modern Tech Stack (2026 Focus)
 
 <details open>
-<summary><b>Backend & Databases</b></summary>
+<summary><b>Backend & Frameworks</b></summary>
 <br>
 <p align="center">
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
   <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white" alt="Spring Boot" />
+  <img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white" alt="NestJS" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+</p>
+</details>
+
+<details open>
+<summary><b>Data, Search & Messaging</b></summary>
+<br>
+<p align="center">
   <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis" />
+  <img src="https://img.shields.io/badge/Elasticsearch-005571?style=for-the-badge&logo=elasticsearch&logoColor=white" alt="Elasticsearch" />
+  <img src="https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white" alt="Apache Kafka" />
+  <img src="https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white" alt="RabbitMQ" />
 </p>
 </details>
 
 <details open>
-<summary><b>Infrastructure & Architecture</b></summary>
+<summary><b>Architecture, DevOps & Observability</b></summary>
 <br>
 <p align="center">
-  <img src="https://img.shields.io/badge/Docker-2CA5E0?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
   <img src="https://img.shields.io/badge/Microservices-000000?style=for-the-badge&logo=microservices&logoColor=white" alt="Microservices" />
-  <img src="https://img.shields.io/badge/REST_API-005571?style=for-the-badge&logo=openapi-initiative&logoColor=white" alt="REST API" />
-</p>
-</details>
-
-<details open>
-<summary><b>Currently Exploring</b></summary>
-<br>
-<p align="center">
-  <img src="https://img.shields.io/badge/Artificial_Intelligence-FF6F00?style=for-the-badge&logo=openai&logoColor=white" alt="AI" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Docker-2CA5E0?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/GitLab_CI-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" alt="GitLab CI" />
+  <img src="https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white" alt="Prometheus" />
+  <img src="https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white" alt="Grafana" />
 </p>
 </details>
 
@@ -83,14 +88,14 @@ I am a **Backend Software Engineer** with a passion for designing and building r
 ### 🌐 Connect With Me
 
 <div align="center">
-  <a href="https://linkedin.com/in/marwanelahfidi" target="_blank">
+  <a href="https://linkedin.com/in/marwane-lahfidi/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="mailto:marwane.lahfidi@gmail.com">
+  <a href="mailto:marwanelahfidi@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <a href="https://twitter.com/Marwane07" target="_blank">
-    <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter" />
+  <a href="https://github.com/Marwane07" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
 </div>
 
